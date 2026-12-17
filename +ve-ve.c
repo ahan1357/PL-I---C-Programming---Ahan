@@ -1,16 +1,2 @@
 #include <stdio.h>
-int main()
-{
-    int num;
-    printf("Enter Your Number: ");
-    scanf("%d", &num);
-
-    if (num > 0)
-        printf("Positive Number\n");
-    else if (num < 0)
-        printf("Negative Number\n");
-    else
-        printf("Number is 0\n");
-
-    return 0;
-}
+int main(void){int n; printf("Enter an integer: "); if(scanf("%d",&n)!=1)return 1; if(n>0)puts("Positive"); else if(n<0)puts("Negative"); else puts("Zero"); return 0;}

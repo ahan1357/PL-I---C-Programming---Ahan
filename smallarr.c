@@ -1,14 +1,2 @@
 #include <stdio.h>
-int main()
-{
-    int arr[7] = {12, 23, 2, 5, 10, 69, 18};
-    int smallest = arr[0];
-
-    for (int i = 1; i < 7; i++) {
-        if (arr[i] < smallest)
-            smallest = arr[i];
-    }
-
-    printf("Smallest number is = %d\n", smallest);
-    return 0;
-}
+int main(void){int data[]={31,14,27,8,19,42}; int size=(int)(sizeof data/sizeof data[0]); int minimum=data[0]; for(int i=1;i<size;i++)if(data[i]<minimum)minimum=data[i]; printf("Smallest value: %d\n",minimum); return 0;}

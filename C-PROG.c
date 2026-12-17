@@ -1,6 +1,2 @@
 #include <stdio.h>
-int main()
-{
-    printf("Ready to learn the concepts of C programming.\n");
-    return 0;
-}
+int main(void){puts("C is a general-purpose programming language."); puts("A program is a set of instructions for a computer."); return 0;}

@@ -1,13 +1,2 @@
 #include <stdio.h>
-int main()
-{
-    int a = 100, b = 20;
-    int *p = &a, *q = &b;
-
-    printf("Addition = %d\n", *p + *q);
-    printf("Subtraction = %d\n", *p - *q);
-    printf("Multiplication = %d\n", *p * *q);
-    printf("Division = %d\n", *p / *q);
-
-    return 0;
-}
+int main(void){int price=120,discount=15; int *p=&price,*d=&discount; printf("After discount: %d\nCombined: %d\nProduct: %d\n",*p-*d,*p+*d,*p**d); return 0;}

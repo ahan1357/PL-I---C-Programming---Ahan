@@ -1,17 +1,2 @@
 #include <stdio.h>
-int main()
-{
-    int choice;
-    printf("Enter a choice from 1 to 4: ");
-    scanf("%d", &choice);
-
-    switch (choice) {
-        case 1: printf("Red\n"); break;
-        case 2: printf("Yellow\n"); break;
-        case 3: printf("Green\n"); break;
-        case 4: printf("Black\n"); break;
-        default: printf("Invalid choice\n");
-    }
-
-    return 0;
-}
+int main(void){int n; puts("1 Blue  2 Orange  3 Violet"); printf("Choice: "); if(scanf("%d",&n)!=1)return 1; switch(n){case 1:puts("Blue");break;case 2:puts("Orange");break;case 3:puts("Violet");break;default:puts("Invalid option");} return 0;}

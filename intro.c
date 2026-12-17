@@ -1,6 +1,2 @@
 #include <stdio.h>
-int main()
-{
-    printf("Welcome to C programming.\n");
-    return 0;
-}
+int main(void){puts("Hello from my first C program!"); puts("This line is printed with puts()."); return 0;}

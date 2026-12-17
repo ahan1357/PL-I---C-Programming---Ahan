@@ -1,15 +1,2 @@
 #include <stdio.h>
-int main()
-{
-    int arr[2][3] = {{12, 23, 2}, {5, 10, 6}};
-
-    printf("Values of array:\n");
-    for (int i = 0; i < 2; i++) {
-        for (int j = 0; j < 3; j++) {
-            printf("%d ", arr[i][j]);
-        }
-        printf("\n");
-    }
-
-    return 0;
-}
+int main(void){int marks[2][3]={{78,84,91},{66,73,88}}; for(int r=0;r<2;r++){for(int c=0;c<3;c++)printf("%4d",marks[r][c]); puts("");} return 0;}

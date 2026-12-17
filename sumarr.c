@@ -1,12 +1,2 @@
 #include <stdio.h>
-int main()
-{
-    int arr[7] = {12, 23, 2, 5, 10, 69, 18};
-    int sum = 0;
-
-    for (int i = 0; i < 7; i++)
-        sum += arr[i];
-
-    printf("Sum = %d\n", sum);
-    return 0;
-}
+int main(void){int values[]={4,7,2,9,5}; int size=(int)(sizeof values/sizeof values[0]); int total=0; for(int i=0;i<size;i++)total+=values[i]; printf("Array total: %d\n",total); return 0;}

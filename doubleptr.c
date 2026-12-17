@@ -1,13 +1,2 @@
 #include <stdio.h>
-int main()
-{
-    int a;
-    printf("Enter the value of a: ");
-    scanf("%d", &a);
-
-    int *ptr1 = &a;
-    int **ptr2 = &ptr1;
-
-    printf("Value of a: %d\n", **ptr2);
-    return 0;
-}
+int main(void){int temperature=26; int *p=&temperature; int **q=&p; printf("Value through pointer-to-pointer: %d\n",**q); return 0;}

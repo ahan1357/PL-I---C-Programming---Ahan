@@ -1,14 +1,2 @@
 #include <stdio.h>
-int main()
-{
-    int a = 40, b = 20;
-    int *p = &a, *q = &b;
-    int **x = &p, **y = &q;
-
-    printf("Addition = %d\n", **x + **y);
-    printf("Subtraction = %d\n", **x - **y);
-    printf("Multiplication = %d\n", **x * **y);
-    printf("Division = %d\n", **x / **y);
-
-    return 0;
-}
+int main(void){int x=18,y=6; int *px=&x,*py=&y; int **a=&px,**b=&py; printf("Sum: %d\nDifference: %d\nProduct: %d\n",**a+**b,**a-**b,**a**b); if(**b)printf("Quotient: %d\n",**a/ **b); return 0;}

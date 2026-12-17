@@ -1,14 +1,2 @@
 #include <stdio.h>
-int main()
-{
-    int marks;
-    printf("Enter your marks: ");
-    scanf("%d", &marks);
-
-    if (marks >= 40)
-        printf("PASS\n");
-    else
-        printf("FAIL\n");
-
-    return 0;
-}
+int main(void){float p; printf("Exam percentage (0-100): "); if(scanf("%f",&p)!=1||p<0||p>100){puts("Invalid percentage");return 1;} puts(p>=40?"Pass":"Not passed"); return 0;}

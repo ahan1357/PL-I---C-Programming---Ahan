@@ -1,14 +1,2 @@
 #include <stdio.h>
-int main()
-{
-    int num;
-    printf("Enter your number: ");
-    scanf("%d", &num);
-
-    if (num % 2 == 0)
-        printf("Even Number\n");
-    else
-        printf("Odd Number\n");
-
-    return 0;
-}
+int main(void){int n; printf("Whole number: "); if(scanf("%d",&n)!=1)return 1; puts(n%2==0?"Even":"Odd"); return 0;}
